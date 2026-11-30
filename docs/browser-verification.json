@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-11-30T08:49:43.642Z",
+  "browser": "Chromium via Playwright",
+  "results": [
+    "Desktop homepage renders 4 featured panels",
+    "WhatsApp composer uses correct phone and entered message",
+    "Catalogue filters, search, list view, product details and quote submission work",
+    "Admin login sees saved quote and updates its status",
+    "Admin creates and edits a published panel; fresh visitor sees updated price",
+    "Authenticated mobile admin workspace and panel editor fit viewport",
+    "Admin delete confirmation and logout work",
+    "390px mobile navigation and all public/admin pages fit viewport"
+  ],
+  "pageErrors": []
+}
